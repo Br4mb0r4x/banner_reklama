@@ -1,37 +1,40 @@
-# LORD OF THE RINGS – LEGOLAS | reklamní bannery
+# The Lord of the Rings: Legolas — reklamní kampaň
 
-Neoficiální fanouškovský reklamní koncept. Nejde o potvrzení existence ani oficiální propagaci hry.
+Školní reklamní koncept se dvěma rozměrově odlišnými bannery. Vizuál v projektu vychází z obrázku dodaného uživatelem.
 
-## Obsah projektu
-- `index.html` – ukázková magazínová stránka se dvěma bannery
-- `assets/banner-static.png` – statický banner 728 × 90 px
-- `banner.html`, `banner.css`, `banner.js` – animovaný HTML5 banner 300 × 250 px
-- `styles.css` – vzhled ukázkové stránky
+## Struktura
+- `index.html` – ukázková magazínová stránka
+- `styles.css` – vzhled stránky
+- `assets/banner-static.jpg` – statický banner 728 × 90 px
+- `banner.html` – animovaný banner 300 × 250 px
+- `banner.css` – animace zoomu, světelného paprsku, částic a šípu
+- `banner.js` – interakce při pohybu kurzoru
+- `assets/legolas-scene.jpg` – optimalizovaný podklad z dodaného obrázku
+
+## Kliknutí a cílová stránka
+Statický i animovaný banner vedou na oficiální web studia Crystal Dynamics:
+https://crystaldynamics.com/studio/
+
+V odkazech jsou UTM parametry; varianty odlišuje `utm_content=static` a `utm_content=animated`.
 
 ## Cílová skupina
-Fanoušci fantasy, světa Pána prstenů a akčních dobrodružných her, přibližně 15–35 let.
+Fanoušci fantasy, Středozemě a akčních adventur, zejména hráči přibližně 15–35 let.
 
-## Vizuální koncept
-Temná lesní atmosféra, odstíny smaragdové zelené, černé a starého zlata. Hlavní sdělení: „OSUD STŘEDOZEMĚ JE VE TVÝCH RUKOU.“ CTA: „VSTUP DO STŘEDOZEMĚ“.
+## Co je známo o hře
+Podle tiskové zprávy vydané při oznámení jde o akční adventuru z pohledu třetí osoby, která vypráví původní příběh Legolase před jeho připojením ke Společenstvu. Hra je ve vývoji v Crystal Dynamics a je postavena na Unreal Engine. Datum vydání a platformy v oznámení uvedeny nebyly.
 
-## Odkazy a UTM
-Obě reklamy vedou na stejnou ukázkovou cílovou adresu `https://example.com/legolas`.
-- statický banner: `utm_content=static`
-- animovaný banner: `utm_content=animated`
-
-Před případným reálným použitím nahraďte `https://example.com/legolas` skutečnou cílovou stránkou.
-
-## Velikosti
-- Statický banner: 728 × 90 px, PNG (velikost souboru viz vlastnosti `assets/banner-static.png`).
-- HTML5 banner: 300 × 250 px; součet souborů `banner.html`, `banner.css` a `banner.js` (velikosti lze ověřit ve správci souborů).
-
-## Kdy použít kterou variantu
-Statický banner je vhodný pro rychlé načtení, jednoduché umístění a prostředí s omezením animací. Animovaný banner lépe přitahuje pozornost díky pohybu mlhy, světelných částic a pulzujícímu tlačítku CTA.
+## Zdroje ověření
+- Oficiální studio Crystal Dynamics: https://crystaldynamics.com/studio/
+- Tisková zpráva k oznámení hry (Games Press, 11. 12. 2026): https://www.gamespress.com/en-US/CRYSTAL-DYNAMICS-MIDDLE-EARTH-ENTERPRISES-REVEAL-THE-LORD-OF-THE-RINGS
+- Oficiální teaser na YouTube kanálu Crystal Dynamics: https://www.youtube.com/watch?v=2sZhRgkTGhc
 
 ## Spuštění
-Otevři `index.html` v prohlížeči. Pro lokální testování můžeš spustit jednoduchý server v této složce:
+Otevři `index.html` v prohlížeči. Pokud prohlížeč omezuje lokální iframe nebo cesty, spusť v adresáři projektu:
 `python -m http.server 8000`
-a otevřít `http://localhost:8000`.
+a otevři `http://localhost:8000`.
+
+## Porovnání formátů
+Statický banner se rychle načítá a funguje i v prostředích s omezením animací. Animovaný banner má výraznější pohyb a může lépe upoutat pozornost; respektuje nastavení `prefers-reduced-motion`.
 
 ## Poznámka
-Názvy a motivy jsou použity pro školní fanouškovský koncept. Projekt není oficiálně spojen s držiteli práv k sérii.
+Jde o neoficiální školní koncept, nikoli oficiální reklamu Crystal Dynamics nebo držitelů práv k Pánovi prstenů.

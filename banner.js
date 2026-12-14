@@ -1,7 +1,15 @@
-// Jemný pohyb atmosféry; animace zůstává funkční i bez JavaScriptu díky CSS.
-document.querySelector('.banner')?.addEventListener('mouseenter', () => {
-  document.querySelector('.banner')?.classList.add('is-hovered');
-});
-document.querySelector('.banner')?.addEventListener('mouseleave', () => {
-  document.querySelector('.banner')?.classList.remove('is-hovered');
-});
+// Interaktivní jemné zvýraznění při najetí; hlavní animace běží přes CSS.
+const ad = document.querySelector('.ad');
+if (ad) {
+  ad.addEventListener('pointermove', (event) => {
+    const rect = ad.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width;
+    const y = (event.clientY - rect.top) / rect.height;
+    ad.style.setProperty('--pointer-x', `${(x * 100).toFixed(1)}%`);
+    ad.style.setProperty('--pointer-y', `${(y * 100).toFixed(1)}%`);
+  });
+  ad.addEventListener('pointerleave', () => {
+    ad.style.removeProperty('--pointer-x');
+    ad.style.removeProperty('--pointer-y');
+  });
+}
